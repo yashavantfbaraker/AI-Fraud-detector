@@ -1,0 +1,6 @@
+{
+  "name": "FraudGuard AI",
+  "description": "Real-Time Anomaly Detection for Fraud Prevention powered by Isolation Forest machine learning, SQLite persistence, and interactive analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
